@@ -1,11 +1,9 @@
-Welcome to the frontend2 wiki!
+Welcome to the Frontend wiki!
 
-For my Front-end documentation you can see my subjects below:
+For my Frontend documentation you can see my subjects below:
 
-Front-end:
-
-Progressive enhancement
-Scope
-Context
-Hoisting
-Closures
+- Progressive enhancement
+- Scope
+- Context
+- Hoisting
+- Closures
